@@ -24,7 +24,7 @@ No coding needed.
    ```
    | Column | Meaning |
    |---|---|
-   | `Server` | A label for you (which Discord server). |
+   | `Server` | Your label for the server. It does not need to match Discord's server name; it is only used for the workflow's optional `server` filter. |
    | `Branch` | Main branch: `executive`, `legislative`, `judicial`, `foreign-affairs`, `community`. |
    | `Subbranch` | Optional — use for old/archived servers (e.g. `archive`). Blank = `main`. |
    | `ChannelID` | The ID you copied. |
