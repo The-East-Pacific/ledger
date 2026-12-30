@@ -1,5 +1,14 @@
 [
   {
+    "channel": "lounge-🔥",
+    "messages": 110019,
+    "branches": [
+      "community"
+    ],
+    "earliest": "2018-10-11",
+    "latest": "2023-02-19"
+  },
+  {
     "channel": "hotel-california",
     "messages": 44140,
     "branches": [
@@ -7,6 +16,15 @@
     ],
     "earliest": "2016-09-07",
     "latest": "2018-04-09"
+  },
+  {
+    "channel": "real-life-ooc",
+    "messages": 17486,
+    "branches": [
+      "community"
+    ],
+    "earliest": "2018-10-11",
+    "latest": "2019-10-15"
   },
   {
     "channel": "weekly-questions",
@@ -27,6 +45,24 @@
     "latest": "2022-09-05"
   },
   {
+    "channel": "nationstates-help",
+    "messages": 3788,
+    "branches": [
+      "community"
+    ],
+    "earliest": "2018-09-30",
+    "latest": "2019-10-15"
+  },
+  {
+    "channel": "magisterium",
+    "messages": 3338,
+    "branches": [
+      "legislative"
+    ],
+    "earliest": "2018-10-14",
+    "latest": "2019-10-15"
+  },
+  {
     "channel": "smack-talk-the-coup",
     "messages": 3049,
     "branches": [
@@ -34,6 +70,15 @@
     ],
     "earliest": "2019-10-15",
     "latest": "2020-01-20"
+  },
+  {
+    "channel": "world-assembly",
+    "messages": 2821,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2018-09-22",
+    "latest": "2019-10-15"
   },
   {
     "channel": "the-plaza",
@@ -97,6 +142,15 @@
     ],
     "earliest": "2019-11-27",
     "latest": "2020-01-08"
+  },
+  {
+    "channel": "propaganda",
+    "messages": 131,
+    "branches": [
+      "community"
+    ],
+    "earliest": "2018-10-13",
+    "latest": "2019-09-11"
   },
   {
     "channel": "UTEP Social Sciences",
