@@ -55,5 +55,7 @@ and `-` negation.
 
 ## Working with this repo (for editors)
 - **Let the workflow do the committing** — it pushes the exports and index for you.
+- Each Archive Ledger run also regenerates `channels.json` and `activity.json` for the
+  public Ledger site. The site reads them live, so no separate site deploy is needed.
 - If you edit files locally, **`git pull` first**, then edit. Both you and the
   workflow push here, so pulling avoids a rejected push.
