@@ -68,6 +68,17 @@ for (const r of all) map[r.ChannelID] = { branch: r.Branch || "misc", sub: r.Sub
 const state = (() => { try { return JSON.parse(fs.readFileSync(STATE_FILE, "utf8")); } catch { return {}; } })();
 const gt = (id, ref) => !ref || BigInt(id) > BigInt(ref);
 
+function readChannelState(channelId) {
+  const raw = state[channelId];
+  if (!raw) return { lastId: "", branch: null, sub: null };
+  if (typeof raw === "string") return { lastId: raw, branch: null, sub: null };
+  return {
+    lastId: String(raw.lastId || ""),
+    branch: raw.branch ?? null,
+    sub: raw.sub ?? null,
+  };
+}
+
 let rows = all;
 if (process.env.BRANCH) rows = rows.filter((r) => (r.Branch || "misc") === process.env.BRANCH);
 if (process.env.SERVER) rows = rows.filter((r) => r.Server === process.env.SERVER);
@@ -141,7 +152,7 @@ const termRows = new Map();
 const branchRows = new Map();
 const allRows = [];
 const changed = [];
-let mirrored = 0, mirrorFailed = 0;
+let mirrored = 0, mirrorFailed = 0, metaChangedChannels = 0;
 
 for (const file of walk(ROOT)) {
   const rel = path.relative(ROOT, file).split(path.sep);
@@ -152,8 +163,11 @@ for (const file of walk(ROOT)) {
   if (!j || !Array.isArray(j.messages)) continue;
   const channelId = j.channel && j.channel.id ? String(j.channel.id) : "";
   const info = map[channelId] || { branch, sub: "main" };
-  const lastId = state[channelId] || "";
+  const prevState = readChannelState(channelId);
+  const lastId = prevState.lastId;
+  const metaChanged = prevState.branch !== info.branch || prevState.sub !== info.sub;
   let maxId = lastId;
+  if (metaChanged) metaChangedChannels++;
 
   for (const m of j.messages) {
     const attachments = [];
@@ -201,10 +215,12 @@ for (const file of walk(ROOT)) {
     if (!branchRows.has(info.branch)) branchRows.set(info.branch, []);
     branchRows.get(info.branch).push(row);
     allRows.push(row);
-    if (gt(m.id, lastId)) changed.push(row);
+    if (metaChanged || gt(m.id, lastId)) changed.push(row);
     if (gt(m.id, maxId)) maxId = m.id;
   }
-  if (maxId) state[channelId] = maxId;
+  if (channelId && (maxId || prevState.branch !== info.branch || prevState.sub !== info.sub)) {
+    state[channelId] = { lastId: maxId, branch: info.branch, sub: info.sub };
+  }
 }
 
 for (const [key, r] of termRows) {
@@ -217,7 +233,7 @@ for (const [branch, r] of branchRows) {
 fs.writeFileSync("all-search-index.json", JSON.stringify(allRows), "utf8");
 writeChannelsIndex(allRows);
 fs.writeFileSync(STATE_FILE, JSON.stringify(state), "utf8");
-console.log(`index: ${allRows.length} messages; new for D1: ${changed.length}; media mirrored ${mirrored}, failed ${mirrorFailed}`);
+console.log(`index: ${allRows.length} messages; for D1: ${changed.length}; metadata resync: ${metaChangedChannels} channel(s); media mirrored ${mirrored}, failed ${mirrorFailed}`);
 
 // 4) Push only new messages to the search backend (upsert, no reset)
 if (!API) { console.log("SEARCH_API not set - skipping backend sync."); process.exit(0); }
