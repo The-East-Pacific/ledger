@@ -1,0 +1,3341 @@
+[
+  {
+    "channel": "hotel-california",
+    "messages": 44140,
+    "branches": [
+      "community"
+    ],
+    "earliest": "2016-09-07",
+    "latest": "2018-04-09"
+  },
+  {
+    "channel": "weekly-questions",
+    "messages": 16642,
+    "branches": [
+      "community"
+    ],
+    "earliest": "2020-03-11",
+    "latest": "2025-06-24"
+  },
+  {
+    "channel": "rmb-campfire",
+    "messages": 4359,
+    "branches": [
+      "community"
+    ],
+    "earliest": "2019-10-17",
+    "latest": "2022-09-05"
+  },
+  {
+    "channel": "smack-talk-the-coup",
+    "messages": 3049,
+    "branches": [
+      "community"
+    ],
+    "earliest": "2019-10-15",
+    "latest": "2020-01-20"
+  },
+  {
+    "channel": "the-plaza",
+    "messages": 2661,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2016-09-07",
+    "latest": "2017-12-27"
+  },
+  {
+    "channel": "tep-evolved",
+    "messages": 2293,
+    "branches": [
+      "urth"
+    ],
+    "earliest": "2016-09-07",
+    "latest": "2017-12-24"
+  },
+  {
+    "channel": "sepc",
+    "messages": 1941,
+    "branches": [
+      "roleplay"
+    ],
+    "earliest": "2017-02-08",
+    "latest": "2017-10-24"
+  },
+  {
+    "channel": "the-magisterium",
+    "messages": 1222,
+    "branches": [
+      "legislative"
+    ],
+    "earliest": "2016-09-07",
+    "latest": "2017-12-20"
+  },
+  {
+    "channel": "news-from-abroad-old",
+    "messages": 748,
+    "branches": [
+      "foreign-affairs"
+    ],
+    "earliest": "2024-01-16",
+    "latest": "2025-06-22"
+  },
+  {
+    "channel": "wa-voting",
+    "messages": 496,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2021-11-24",
+    "latest": "2024-06-25"
+  },
+  {
+    "channel": "tep-history-lesson",
+    "messages": 384,
+    "branches": [
+      "community"
+    ],
+    "earliest": "2019-11-27",
+    "latest": "2020-01-08"
+  },
+  {
+    "channel": "UTEP Social Sciences",
+    "messages": 99,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2023-03-24",
+    "latest": "2024-04-02"
+  },
+  {
+    "channel": "[Concluded] GA - Repeal \"Ship Recycling and Breaking Protocols\"",
+    "messages": 97,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-07-18",
+    "latest": "2025-08-03"
+  },
+  {
+    "channel": "[Concluded] GA - Repeal \"Food Welfare Act\"",
+    "messages": 71,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-08-24",
+    "latest": "2025-09-28"
+  },
+  {
+    "channel": "[Passed] GA - Repeal \"Clean Water Act\"",
+    "messages": 50,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-08-24",
+    "latest": "2025-10-11"
+  },
+  {
+    "channel": "UTEP Humanities",
+    "messages": 50,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2023-03-24",
+    "latest": "2024-04-02"
+  },
+  {
+    "channel": "[Concluded] GA - Gender Affirmation Procedures (Resubmit)",
+    "messages": 49,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-02-18",
+    "latest": "2025-03-26"
+  },
+  {
+    "channel": "[PASSED] SC - Commend Staidear",
+    "messages": 43,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-11-12",
+    "latest": "2025-11-20"
+  },
+  {
+    "channel": "[Concluded] GA - Repeal \"Epidemic Investigation Act\"",
+    "messages": 39,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-06-02",
+    "latest": "2025-09-02"
+  },
+  {
+    "channel": "[Concluded] GA - Repeal \"Forced Blood Sport Eradication Act\" (Resubmit)",
+    "messages": 36,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-06-01",
+    "latest": "2024-07-03"
+  },
+  {
+    "channel": "[Concluded] GA - Supporting Marijuana Smokers",
+    "messages": 35,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-12-31",
+    "latest": "2025-01-21"
+  },
+  {
+    "channel": "[Concluded] SC - Ending the Practice of Trophy and Display Regions (Resolution at Vote)",
+    "messages": 35,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-06-29",
+    "latest": "2025-07-02"
+  },
+  {
+    "channel": "[Concluded] GA - World Assembly Headquarters And Casino Act",
+    "messages": 34,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-01-24",
+    "latest": "2025-03-01"
+  },
+  {
+    "channel": "[Concluded] GA - Improved Food Access",
+    "messages": 33,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-03-30",
+    "latest": "2025-08-27"
+  },
+  {
+    "channel": "WA Campaign Telegrams",
+    "messages": 32,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-08-07",
+    "latest": "2025-10-14"
+  },
+  {
+    "channel": "[Concluded] GA - Repeal \"WA General Fund\"",
+    "messages": 31,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-07-31",
+    "latest": "2025-08-11"
+  },
+  {
+    "channel": "[Concluded] SC - Repeal \"Injunct Yessss\"",
+    "messages": 31,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-04-30",
+    "latest": "2025-06-06"
+  },
+  {
+    "channel": "[Concluded] GA - International Food Labeling Act",
+    "messages": 30,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-07-31",
+    "latest": "2025-08-23"
+  },
+  {
+    "channel": "Final Ride Repeals",
+    "messages": 30,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2026-03-31",
+    "latest": "2026-05-31"
+  },
+  {
+    "channel": "[Concluded] GA - Repeal \"Consular Protection Arrangements\"",
+    "messages": 29,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-08-13",
+    "latest": "2025-09-20"
+  },
+  {
+    "channel": "[Concluded] GA - Sand Industry Standards Act",
+    "messages": 29,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-07-02",
+    "latest": "2025-07-26"
+  },
+  {
+    "channel": "[Concluded] SC - Repeal \"Injunct UEPU\"",
+    "messages": 29,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-09-05",
+    "latest": "2025-09-14"
+  },
+  {
+    "channel": "[Concluded] GA - Higher Education Convention",
+    "messages": 28,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-06-06",
+    "latest": "2025-06-27"
+  },
+  {
+    "channel": "[DEFEATED] GA - Repeal \"Universal Library Coalition\"",
+    "messages": 26,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-10-04",
+    "latest": "2025-12-13"
+  },
+  {
+    "channel": "[Concluded] SC - Commend Dilber",
+    "messages": 25,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-08-01",
+    "latest": "2024-08-11"
+  },
+  {
+    "channel": "[Concluded] SC - Commend Philosophers (Re-Submit)",
+    "messages": 25,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-09-26",
+    "latest": "2024-10-03"
+  },
+  {
+    "channel": "[Concluded] GA - Feed The Wild Birds Bread",
+    "messages": 24,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-07-31",
+    "latest": "2025-08-07"
+  },
+  {
+    "channel": "[Concluded] SC - Declaration On Cannibalism",
+    "messages": 24,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-08-27",
+    "latest": "2024-09-02"
+  },
+  {
+    "channel": "[Concluded] SC - Repeal \"Injunct Alcatraz\"",
+    "messages": 24,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-08-29",
+    "latest": "2025-09-10"
+  },
+  {
+    "channel": "[Concluded] GA - Repeal \"Land Reclamation Regulation\"",
+    "messages": 23,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-06-14",
+    "latest": "2025-07-02"
+  },
+  {
+    "channel": "[Concluded] GA - Repeal \"World Psychoactive Drugs Act\"",
+    "messages": 23,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-05-26",
+    "latest": "2025-06-14"
+  },
+  {
+    "channel": "[Concluded] SC - Repeal \"Condemn The Black Hawks\" (SC#217)",
+    "messages": 23,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-09-02",
+    "latest": "2024-09-08"
+  },
+  {
+    "channel": "[DEFEATED] GA - Repeal \"The Civil Charter of the World Assembly\"",
+    "messages": 23,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-09-22",
+    "latest": "2025-12-27"
+  },
+  {
+    "channel": "[PASSED] GA - Repeal \"Animal Husbandry Feed Chain\"",
+    "messages": 22,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-09-02",
+    "latest": "2025-11-03"
+  },
+  {
+    "channel": "[Concluded] GA - Prohibiting Racism",
+    "messages": 21,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-05-26",
+    "latest": "2025-06-11"
+  },
+  {
+    "channel": "[Concluded] GA - Repeal \"Medical Facilities Protection\"",
+    "messages": 21,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-08-12",
+    "latest": "2025-09-28"
+  },
+  {
+    "channel": "[Concluded] SC - Repeal \"Condemn The Black Hawks\" (SC#52)",
+    "messages": 21,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-09-24",
+    "latest": "2024-10-01"
+  },
+  {
+    "channel": "[Concluded] GA - Repeal \"Read The Resolution Act\"",
+    "messages": 20,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-05-07",
+    "latest": "2025-05-18"
+  },
+  {
+    "channel": "[Passed] GA - Repeal \"Drug Trafficking Act\"",
+    "messages": 20,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-08-24",
+    "latest": "2025-10-18"
+  },
+  {
+    "channel": "[PASSED] GA - Repeal \"The Prisoners Of War Accord\"",
+    "messages": 20,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-07-31",
+    "latest": "2025-10-26"
+  },
+  {
+    "channel": "[Concluded] GA - Obesity Awareness",
+    "messages": 19,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-10-22",
+    "latest": "2024-11-09"
+  },
+  {
+    "channel": "[Concluded] GA - Repeal \"Against Conflict Minerals\"",
+    "messages": 19,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-05-29",
+    "latest": "2025-06-18"
+  },
+  {
+    "channel": "[Concluded] SC - Liberate Kelios",
+    "messages": 19,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-09-06",
+    "latest": "2024-09-12"
+  },
+  {
+    "channel": "[DEFEATED] SC - Condemn The Pacific",
+    "messages": 19,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2026-01-21",
+    "latest": "2026-01-26"
+  },
+  {
+    "channel": "[Concluded] GA - Committee Qualifications",
+    "messages": 18,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-06-14",
+    "latest": "2025-07-06"
+  },
+  {
+    "channel": "[Concluded] GA - Repeal \"Compliance Commission\"",
+    "messages": 18,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-07-11",
+    "latest": "2025-07-31"
+  },
+  {
+    "channel": "[Concluded] SC - Commend The League",
+    "messages": 18,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-08-07",
+    "latest": "2024-08-19"
+  },
+  {
+    "channel": "[DEFEATED] GA - Convention On Artistic Usage",
+    "messages": 18,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-10-04",
+    "latest": "2025-12-18"
+  },
+  {
+    "channel": "[PASSED] GA - Repeal “Independent investment Research Protocol”",
+    "messages": 18,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-09-09",
+    "latest": "2025-11-15"
+  },
+  {
+    "channel": "[PASSED] GA - Repeal \"Protecting Migratory Animals\"",
+    "messages": 18,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-09-08",
+    "latest": "2025-11-11"
+  },
+  {
+    "channel": "[PASSED] SC - Commend The Order of the Grey Wardens",
+    "messages": 18,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-11-16",
+    "latest": "2025-11-29"
+  },
+  {
+    "channel": "[Concluded] GA - Repeal \"Volcanic Activity Convention\"",
+    "messages": 17,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-07-29",
+    "latest": "2024-12-29"
+  },
+  {
+    "channel": "[Concluded] GA - Responsible Energy Infrastructure",
+    "messages": 17,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-06-06",
+    "latest": "2025-06-29"
+  },
+  {
+    "channel": "[Concluded] SC - Commend Anjan Kloss",
+    "messages": 17,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-08-29",
+    "latest": "2025-09-05"
+  },
+  {
+    "channel": "[PASSED] GA - Repeal \"Medical Facilities Protection\"",
+    "messages": 17,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2026-01-19",
+    "latest": "2026-03-16"
+  },
+  {
+    "channel": "announcements",
+    "messages": 17,
+    "branches": [
+      "community"
+    ],
+    "earliest": "2016-09-07",
+    "latest": "2018-04-09"
+  },
+  {
+    "channel": "[Concluded] SC - Condemn Feux",
+    "messages": 16,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-01-02",
+    "latest": "2025-01-08"
+  },
+  {
+    "channel": "[Concluded] SC - Condemn Jar Wattinree",
+    "messages": 16,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-10-25",
+    "latest": "2024-11-09"
+  },
+  {
+    "channel": "[DEFEATED] GA - Ban On Chemical Weapons",
+    "messages": 16,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-09-22",
+    "latest": "2025-11-29"
+  },
+  {
+    "channel": "[DEFEATED] SC - Condemn Hawaiian Isle",
+    "messages": 16,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-12-04",
+    "latest": "2025-12-09"
+  },
+  {
+    "channel": "[Concluded] GA - Repeal \"Prevention Of Hate Crime\"",
+    "messages": 15,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-08-12",
+    "latest": "2025-09-05"
+  },
+  {
+    "channel": "[Concluded] GA - Repeal “Promotion of Bee-Keeping”",
+    "messages": 15,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-05-13",
+    "latest": "2025-05-26"
+  },
+  {
+    "channel": "[Concluded] GA - Repeal \"Safe Disposal Of Nuclear Waste\"",
+    "messages": 15,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-07-31",
+    "latest": "2025-08-19"
+  },
+  {
+    "channel": "[Concluded] SC - Liberate New Chiken",
+    "messages": 15,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-05-21",
+    "latest": "2025-05-29"
+  },
+  {
+    "channel": "[Concluded] SC - Repeal \"Condemn Tinfect\"",
+    "messages": 15,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-06-06",
+    "latest": "2025-06-13"
+  },
+  {
+    "channel": "[Concluded] SC - Repeal \"The Great Costume Party\"",
+    "messages": 15,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-11-02",
+    "latest": "2025-01-08"
+  },
+  {
+    "channel": "[PASSED] GA - Repeal \"Workplace Safety Standards Act\"",
+    "messages": 15,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-09-27",
+    "latest": "2025-12-05"
+  },
+  {
+    "channel": "[PASSED] SC - Commend El Fiji Grande",
+    "messages": 15,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-10-21",
+    "latest": "2025-10-26"
+  },
+  {
+    "channel": "[PASSED] SC - Repeal “Commend Hulldom”",
+    "messages": 15,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-12-08",
+    "latest": "2025-12-13"
+  },
+  {
+    "channel": "[Withdrawn] SC - Condemn Suspicious",
+    "messages": 15,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-07-29",
+    "latest": "2024-08-01"
+  },
+  {
+    "channel": "[Concluded] GA - Repeal \"Microcredit And Microgrants\"",
+    "messages": 14,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-05-09",
+    "latest": "2025-05-21"
+  },
+  {
+    "channel": "[Concluded] GA - Repeal \"WA Labor Relations Act\"",
+    "messages": 14,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-08-12",
+    "latest": "2025-09-12"
+  },
+  {
+    "channel": "[Concluded] SC - Commend Onderkelkia",
+    "messages": 14,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-08-07",
+    "latest": "2025-08-15"
+  },
+  {
+    "channel": "[Concluded] SC - On Embassy Collection",
+    "messages": 14,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-09-26",
+    "latest": "2024-10-08"
+  },
+  {
+    "channel": "[DEFEATED] GA - Nuclear Decommissioning Act",
+    "messages": 14,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-08-24",
+    "latest": "2025-10-14"
+  },
+  {
+    "channel": "[PASSED] GA - First Contact Protocols",
+    "messages": 14,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-08-13",
+    "latest": "2025-09-24"
+  },
+  {
+    "channel": "[PASSED] GA - Repeal \"Medical Research Ethics Act\"",
+    "messages": 14,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-12-22",
+    "latest": "2026-02-19"
+  },
+  {
+    "channel": "[Withdrawn] GA - Gender Affirmation Treatment",
+    "messages": 14,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-02-04",
+    "latest": "2025-02-07"
+  },
+  {
+    "channel": "GA - Virtual Mind Convention",
+    "messages": 14,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-03-05",
+    "latest": "2025-03-15"
+  },
+  {
+    "channel": "[Concluded] GA - Repeal \"World Assembly Headquarters\"",
+    "messages": 13,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-01-04",
+    "latest": "2025-01-24"
+  },
+  {
+    "channel": "[Concluded] SC - Injunct Communitas",
+    "messages": 13,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-08-23",
+    "latest": "2025-08-29"
+  },
+  {
+    "channel": "[Concluded] SC - Repeal \"Commend August\"",
+    "messages": 13,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-05-05",
+    "latest": "2025-05-13"
+  },
+  {
+    "channel": "[DEFEATED] GA - Digital Addiction Protocol (Resubmit)",
+    "messages": 13,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-09-02",
+    "latest": "2025-11-07"
+  },
+  {
+    "channel": "[DEFEATED] GA - Restoring Workplace Discrimination Protections",
+    "messages": 13,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-10-15",
+    "latest": "2026-01-06"
+  },
+  {
+    "channel": "[PASSED] GA - Removing Toxins From Infrastructure (Resubmit 2)",
+    "messages": 13,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-09-22",
+    "latest": "2025-11-20"
+  },
+  {
+    "channel": "[PASSED] GA - Repeal \"Convention On Wartime Deceased\"",
+    "messages": 13,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-09-27",
+    "latest": "2025-12-09"
+  },
+  {
+    "channel": "[PASSED] GA - Repeal \"International Road Safety\"",
+    "messages": 13,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2026-01-19",
+    "latest": "2026-03-08"
+  },
+  {
+    "channel": "[PASSED] GA - Repeal \"Restrictions On Child Labor\"",
+    "messages": 13,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2026-02-16",
+    "latest": "2026-04-01"
+  },
+  {
+    "channel": "[PASSED] SC - Commend Foxomexra",
+    "messages": 13,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-09-14",
+    "latest": "2025-09-24"
+  },
+  {
+    "channel": "[Concluded] GA - Repeal \"Chemical Weapons Accord\" (Ostro) (Resubmit)",
+    "messages": 12,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-06-29",
+    "latest": "2025-07-19"
+  },
+  {
+    "channel": "[Concluded] GA - Sustainable Timber Standards",
+    "messages": 12,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-01-08",
+    "latest": "2025-01-28"
+  },
+  {
+    "channel": "[Concluded] SC - Commend Apulita",
+    "messages": 12,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-07-22",
+    "latest": "2025-07-31"
+  },
+  {
+    "channel": "[Concluded] SC - Commend Grea Kriopia (Resolution at Vote)",
+    "messages": 12,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-07-26",
+    "latest": "2024-08-01"
+  },
+  {
+    "channel": "[Concluded] SC - Commend Socialist Platypus",
+    "messages": 12,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-12-10",
+    "latest": "2024-12-19"
+  },
+  {
+    "channel": "[Concluded] SC - On Catherine Gratwick",
+    "messages": 12,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-05-25",
+    "latest": "2024-06-01"
+  },
+  {
+    "channel": "[PASSED] GA - Repeal \"Humanitarian Transport\"",
+    "messages": 12,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2026-02-16",
+    "latest": "2026-04-09"
+  },
+  {
+    "channel": "[PASSED] GA - Repeal \"Radiological Terrorism\"",
+    "messages": 12,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-11-07",
+    "latest": "2026-01-26"
+  },
+  {
+    "channel": "[Withdrawn] GA - Use Of Nuclear Weapons",
+    "messages": 12,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-07-31",
+    "latest": "2025-08-12"
+  },
+  {
+    "channel": "[Concluded] GA - Mining Safety Accord (Resubmit)",
+    "messages": 11,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-10-25",
+    "latest": "2024-11-19"
+  },
+  {
+    "channel": "[Concluded] GA - Regarding Recreational Drugs",
+    "messages": 11,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-06-14",
+    "latest": "2025-07-11"
+  },
+  {
+    "channel": "[Concluded] GA - Regulating Astronautical Procedures",
+    "messages": 11,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-12-09",
+    "latest": "2024-12-31"
+  },
+  {
+    "channel": "[Concluded] GA - Repeal \"Statistical Data Practice\"",
+    "messages": 11,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-07-31",
+    "latest": "2025-08-15"
+  },
+  {
+    "channel": "[Concluded] SC - Commend Klopstock",
+    "messages": 11,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-09-12",
+    "latest": "2025-09-18"
+  },
+  {
+    "channel": "[Concluded] SC - Commend Tinhampton (Resolution at Vote)",
+    "messages": 11,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-05-18",
+    "latest": "2025-05-21"
+  },
+  {
+    "channel": "[Concluded] SC - Condemn New Ordered (Re-Submit)",
+    "messages": 11,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-10-08",
+    "latest": "2024-10-24"
+  },
+  {
+    "channel": "[Concluded] SC - Repeal \"All I Want For Christmas Is You\"",
+    "messages": 11,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-12-04",
+    "latest": "2024-12-11"
+  },
+  {
+    "channel": "[Concluded] SC - Repeal “Liberate Alcatraz”",
+    "messages": 11,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-07-17",
+    "latest": "2025-07-22"
+  },
+  {
+    "channel": "[Concluded] SC - Repeal \"Liberate Eclipsis\" (Resubmit)",
+    "messages": 11,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-12-04",
+    "latest": "2024-12-17"
+  },
+  {
+    "channel": "[DEFEATED] GA - Against Racial Segregation",
+    "messages": 11,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-10-29",
+    "latest": "2026-01-19"
+  },
+  {
+    "channel": "[PASSED] GA - Repeal \"A Ban on Forced Disappearances\"",
+    "messages": 11,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-08-24",
+    "latest": "2025-10-06"
+  },
+  {
+    "channel": "[PASSED] GA - Repeal \"Emergency Broadcasting Standards\"",
+    "messages": 11,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-08-24",
+    "latest": "2025-10-26"
+  },
+  {
+    "channel": "[PASSED] GA - Repeal \"International Postal Union\"",
+    "messages": 11,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-08-24",
+    "latest": "2025-10-03"
+  },
+  {
+    "channel": "[PASSED] GA - Repeal \"Legal Competence\"",
+    "messages": 11,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2026-02-16",
+    "latest": "2026-04-18"
+  },
+  {
+    "channel": "[PASSED] GA - Repeal \"Sustainable Fishing Act\"",
+    "messages": 11,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2026-02-20",
+    "latest": "2026-04-25"
+  },
+  {
+    "channel": "UTEP NationStates",
+    "messages": 11,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2023-03-24",
+    "latest": "2023-10-19"
+  },
+  {
+    "channel": "[Concluded] GA - Normalized Templates For Passports",
+    "messages": 10,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-05-13",
+    "latest": "2025-05-25"
+  },
+  {
+    "channel": "[Concluded] GA - Repeal \"Convention Against Genocide\"",
+    "messages": 10,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-04-22",
+    "latest": "2025-05-09"
+  },
+  {
+    "channel": "[Concluded] GA - Repeal \"Convention Against Heinous Crimes\" (Resubmit)",
+    "messages": 10,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-05-26",
+    "latest": "2025-06-06"
+  },
+  {
+    "channel": "[Concluded] GA - Repeal \"Freedom Of Association\"",
+    "messages": 10,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-08-12",
+    "latest": "2025-09-08"
+  },
+  {
+    "channel": "[Concluded] GA - Repeal \"Pre-Packaged Food Labels\"",
+    "messages": 10,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-12-09",
+    "latest": "2025-01-08"
+  },
+  {
+    "channel": "[Concluded] GA - Repeal \"Reef Preservation And Restoration\"",
+    "messages": 10,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-06-22",
+    "latest": "2025-07-14"
+  },
+  {
+    "channel": "[Concluded] GA - Repeal \"Universal Clinical Trials Act\"",
+    "messages": 10,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-08-13",
+    "latest": "2025-09-17"
+  },
+  {
+    "channel": "[Concluded] SC - Commend The Plains of Perdition",
+    "messages": 10,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-04-11",
+    "latest": "2025-04-13"
+  },
+  {
+    "channel": "[Concluded] SC - Condemn Bogus Not True Fake Town (lol)",
+    "messages": 10,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-06-15",
+    "latest": "2024-06-25"
+  },
+  {
+    "channel": "[Concluded] SC - Condemn Norgsveldet",
+    "messages": 10,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-05-18",
+    "latest": "2025-05-26"
+  },
+  {
+    "channel": "[DEFEATED] GA - Honest Labelling Of Foreign Aid Act",
+    "messages": 10,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-10-04",
+    "latest": "2025-12-22"
+  },
+  {
+    "channel": "[DEFEATED] GA - Repeal \"Combating International Piracy\"",
+    "messages": 10,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-10-18",
+    "latest": "2026-01-19"
+  },
+  {
+    "channel": "[PASSED] GA - Repeal \"Basic Self-Defense Rights\"",
+    "messages": 10,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-10-11",
+    "latest": "2026-01-02"
+  },
+  {
+    "channel": "[PASSED] GA - Repeal \"Blood Donation Safety And Equality Act\"",
+    "messages": 10,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2026-01-02",
+    "latest": "2026-02-23"
+  },
+  {
+    "channel": "[PASSED] SC - Commend Great Bights Mum",
+    "messages": 10,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-12-28",
+    "latest": "2026-01-10"
+  },
+  {
+    "channel": "[Withdrawn] GA - Repeal \"Prevention Of Hate Crime\"",
+    "messages": 10,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-07-18",
+    "latest": "2025-07-31"
+  },
+  {
+    "channel": "UTEP Sciences",
+    "messages": 10,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2023-03-24",
+    "latest": "2024-04-02"
+  },
+  {
+    "channel": "[At Vote] SC - Commend Common-Sense Politics",
+    "messages": 9,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-07-18",
+    "latest": "2025-07-26"
+  },
+  {
+    "channel": "[Concluded] GA - Delegate Representation Act",
+    "messages": 9,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-01-24",
+    "latest": "2025-03-05"
+  },
+  {
+    "channel": "[Concluded] GA - Improving Safety In Deep Learning Development (Resubmit)",
+    "messages": 9,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-07-13",
+    "latest": "2024-07-28"
+  },
+  {
+    "channel": "[Concluded] GA - Reef Preservation And Restoration",
+    "messages": 9,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-05-03",
+    "latest": "2024-05-28"
+  },
+  {
+    "channel": "[Concluded] GA - Regulating Industrial Sand Mining",
+    "messages": 9,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-12-09",
+    "latest": "2024-12-26"
+  },
+  {
+    "channel": "[Concluded] GA - Repeal \"Cannibalism Act\"",
+    "messages": 9,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-08-27",
+    "latest": "2024-09-22"
+  },
+  {
+    "channel": "[Concluded] GA - Repeal \"Diplomat Protection Act\"",
+    "messages": 9,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-06-29",
+    "latest": "2025-07-22"
+  },
+  {
+    "channel": "[Concluded] GA - Repeal \"Virtual Mind Convention\"",
+    "messages": 9,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-04-11",
+    "latest": "2025-04-16"
+  },
+  {
+    "channel": "[Concluded] SC - Commend Kanta Hame (Resolution at Vote)",
+    "messages": 9,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-12-21",
+    "latest": "2024-12-26"
+  },
+  {
+    "channel": "[Concluded] SC - Commend Kaschovia",
+    "messages": 9,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-09-02",
+    "latest": "2025-09-08"
+  },
+  {
+    "channel": "[Concluded] SC - Commend Kractero (Upper Tuchoim)",
+    "messages": 9,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-01-21",
+    "latest": "2025-01-25"
+  },
+  {
+    "channel": "[Concluded] SC - Commend Nasicournia",
+    "messages": 9,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-06-19",
+    "latest": "2024-06-27"
+  },
+  {
+    "channel": "[Concluded] SC - Commend Ravania Ultra",
+    "messages": 9,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-05-23",
+    "latest": "2025-06-02"
+  },
+  {
+    "channel": "[PASSED] GA - Hate Crime Prevention And Enforcement",
+    "messages": 9,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-10-29",
+    "latest": "2026-01-26"
+  },
+  {
+    "channel": "[PASSED] GA - Repeal \"Access To Courts\"",
+    "messages": 9,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2026-01-02",
+    "latest": "2026-03-01"
+  },
+  {
+    "channel": "[PASSED] GA - Repeal “Access To Euthanasia Services”",
+    "messages": 9,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2026-01-10",
+    "latest": "2026-03-08"
+  },
+  {
+    "channel": "[PASSED] GA - Repeal \"Ban On Ritual Sacrifice\"",
+    "messages": 9,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2026-01-19",
+    "latest": "2026-03-16"
+  },
+  {
+    "channel": "[PASSED] GA - Repeal \"Proper Hygiene For Medical Instruments\"",
+    "messages": 9,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2026-02-16",
+    "latest": "2026-04-18"
+  },
+  {
+    "channel": "[PASSED] GA - Repeal \"WA Misrepresentation Protocols\"",
+    "messages": 9,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-10-15",
+    "latest": "2026-01-10"
+  },
+  {
+    "channel": "[PASSED] SC - Commend New United Common-lands",
+    "messages": 9,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-12-22",
+    "latest": "2025-12-31"
+  },
+  {
+    "channel": "[PASSED] SC - Commend Overthinkers",
+    "messages": 9,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-11-11",
+    "latest": "2025-11-16"
+  },
+  {
+    "channel": "[PASSED] SC - Repeal \"Injunct Vibonia\"",
+    "messages": 9,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2026-04-02",
+    "latest": "2026-04-09"
+  },
+  {
+    "channel": "[AT VOTE - FOR] SC - Commend Rushmore",
+    "messages": 8,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-12-22",
+    "latest": "2025-12-27"
+  },
+  {
+    "channel": "[Concluded] GA - Against Inefficient Interrogation Methods (Pending)",
+    "messages": 8,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-06-14",
+    "latest": "2025-06-19"
+  },
+  {
+    "channel": "[Concluded] GA - Regulating Games Of Chance And Skill (Re-Submit)",
+    "messages": 8,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-10-08",
+    "latest": "2024-10-24"
+  },
+  {
+    "channel": "[Concluded] GA - Repeal \"Chemical Weapons Accords\" (Ostro)",
+    "messages": 8,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-04-07",
+    "latest": "2025-04-11"
+  },
+  {
+    "channel": "[Concluded] GA - Repeal \"Protected Public Domain Dedications\"",
+    "messages": 8,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-06-14",
+    "latest": "2025-06-22"
+  },
+  {
+    "channel": "[Concluded] GA - Repeal “Reducing Bycatch”",
+    "messages": 8,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-10-07",
+    "latest": "2024-10-16"
+  },
+  {
+    "channel": "[Concluded] GA - Repeal \"Rights Of The Quarantined\"",
+    "messages": 8,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-01-24",
+    "latest": "2025-02-25"
+  },
+  {
+    "channel": "[Concluded] GA - Repeal \"Timber Production And Sale Oversight\"",
+    "messages": 8,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-08-02",
+    "latest": "2024-09-02"
+  },
+  {
+    "channel": "[Concluded] GA - Repeal \"WA Numeration And Units Act\"",
+    "messages": 8,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-05-26",
+    "latest": "2025-09-22"
+  },
+  {
+    "channel": "[Concluded] GA - Responsible Usage Of World Assembly Funds",
+    "messages": 8,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-08-01",
+    "latest": "2024-08-21"
+  },
+  {
+    "channel": "[Concluded] GA - The Right To Nature",
+    "messages": 8,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-08-07",
+    "latest": "2024-09-02"
+  },
+  {
+    "channel": "[Concluded] SC - Commend Arselia (Resolution at Vote)",
+    "messages": 8,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-03-06",
+    "latest": "2025-03-10"
+  },
+  {
+    "channel": "[Concluded] SC - Commend Vylixan",
+    "messages": 8,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-12-23",
+    "latest": "2024-12-29"
+  },
+  {
+    "channel": "[Concluded] SC - Commend Yodle",
+    "messages": 8,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-09-15",
+    "latest": "2024-09-24"
+  },
+  {
+    "channel": "[Concluded] SC - Liberate Empires Forever United (Army of Revolutions)",
+    "messages": 8,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-11-24",
+    "latest": "2024-12-04"
+  },
+  {
+    "channel": "[Concluded] SC - On Proposals",
+    "messages": 8,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-10-16",
+    "latest": "2024-10-24"
+  },
+  {
+    "channel": "[Concluded] SC - Repeal \"Liberate Arkana Coalition\"",
+    "messages": 8,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-07-28",
+    "latest": "2024-08-04"
+  },
+  {
+    "channel": "[DEFEATED] GA - Protection Of Stateless Persons",
+    "messages": 8,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-09-24",
+    "latest": "2025-12-01"
+  },
+  {
+    "channel": "[DEFEATED] SC - Condemn Sambuca (Resolution at Vote)",
+    "messages": 8,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2026-03-16",
+    "latest": "2026-03-31"
+  },
+  {
+    "channel": "[PASSED] GA - Repeal \"Prohibition Of Unwarranted Digital Surveillance\"",
+    "messages": 8,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-11-23",
+    "latest": "2026-02-11"
+  },
+  {
+    "channel": "[PASSED] GA - Repeal \"Protecting Press Freedoms\"",
+    "messages": 8,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-09-22",
+    "latest": "2025-11-29"
+  },
+  {
+    "channel": "[PASSED] GA - Repeal \"Responsibility In Transferring Arms\"",
+    "messages": 8,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-12-13",
+    "latest": "2026-02-15"
+  },
+  {
+    "channel": "[PASSED] GA - Repeal \"Sophisticated Investors Protocol\"",
+    "messages": 8,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-08-29",
+    "latest": "2025-10-30"
+  },
+  {
+    "channel": "[PASSED] GA - Repeal \"WA Numeration And Units Act\"",
+    "messages": 8,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-10-11",
+    "latest": "2025-12-31"
+  },
+  {
+    "channel": "[PASSED] SC - Condemn Davelands",
+    "messages": 8,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2026-03-28",
+    "latest": "2026-04-02"
+  },
+  {
+    "channel": "[PASSED] SC - Repeal \"Commend Evil Wolf\"",
+    "messages": 8,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-12-19",
+    "latest": "2025-12-23"
+  },
+  {
+    "channel": "[Withdrawn] GA - Repeal \"Access To Abortion\"",
+    "messages": 8,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-12-13",
+    "latest": "2025-12-23"
+  },
+  {
+    "channel": "GA - Convention Against Torture",
+    "messages": 8,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-05-05",
+    "latest": "2025-05-21"
+  },
+  {
+    "channel": "Holos UTEP",
+    "messages": 8,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2022-12-17",
+    "latest": "2024-04-02"
+  },
+  {
+    "channel": "[AT VOTE - AGAINST] GA - Repeal \"Freedom of Information Act\"",
+    "messages": 7,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2026-03-09",
+    "latest": "2026-04-25"
+  },
+  {
+    "channel": "[AT VOTE - FOR] GA - Repeal \"A Promotion Of Basic Education\"",
+    "messages": 7,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-11-07",
+    "latest": "2026-02-08"
+  },
+  {
+    "channel": "[Concluded] GA - Concerning Religious Attitudes To Sexual Minorities",
+    "messages": 7,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-12-23",
+    "latest": "2024-12-26"
+  },
+  {
+    "channel": "[Concluded] GA - Convention On Ecologial Warfare",
+    "messages": 7,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-02-10",
+    "latest": "2025-03-14"
+  },
+  {
+    "channel": "[Concluded] GA - Medical Care For The Incarcerated",
+    "messages": 7,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-01-12",
+    "latest": "2025-02-12"
+  },
+  {
+    "channel": "[Concluded] GA - Minors' Safety In Religious Institutions Act",
+    "messages": 7,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-08-01",
+    "latest": "2024-08-14"
+  },
+  {
+    "channel": "[Concluded] GA - Protecting Wartime Internees",
+    "messages": 7,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-07-31",
+    "latest": "2025-08-12"
+  },
+  {
+    "channel": "[Concluded] GA - Regulating Per- and Polyfluoroalkyl Substances",
+    "messages": 7,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-08-02",
+    "latest": "2024-08-27"
+  },
+  {
+    "channel": "[Concluded] GA - Repeal \"Action On Period Poverty\" (Resubmit)",
+    "messages": 7,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-07-21",
+    "latest": "2024-07-26"
+  },
+  {
+    "channel": "[Concluded] GA - Repeal \"Asbestos Consumption, Disposal And Worker Protection\"",
+    "messages": 7,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-05-18",
+    "latest": "2025-05-29"
+  },
+  {
+    "channel": "[Concluded] GA - Repeal \"Concerning Financial Fraud\"",
+    "messages": 7,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-08-09",
+    "latest": "2024-09-08"
+  },
+  {
+    "channel": "[Concluded] GA - Repeal “Prevention Of Identity Theft”",
+    "messages": 7,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-05-21",
+    "latest": "2025-06-02"
+  },
+  {
+    "channel": "[Concluded] GA - Repeal \"Procedural Rights Of Defendants\"",
+    "messages": 7,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-10-06",
+    "latest": "2024-10-14"
+  },
+  {
+    "channel": "[Concluded] GA - Unscrupulous Debt Collection Practices",
+    "messages": 7,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-05-03",
+    "latest": "2024-06-01"
+  },
+  {
+    "channel": "[Concluded] SC - Commend Siwale",
+    "messages": 7,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-02-25",
+    "latest": "2025-03-05"
+  },
+  {
+    "channel": "[Concluded] SC - Commend Writinglegend",
+    "messages": 7,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-06-14",
+    "latest": "2024-06-19"
+  },
+  {
+    "channel": "[Concluded] SC - Declaration On Diplomacy",
+    "messages": 7,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-10-25",
+    "latest": "2024-11-09"
+  },
+  {
+    "channel": "[Concluded] SC - Repeal “Injunct Yessssss” (Resubmit)",
+    "messages": 7,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-05-21",
+    "latest": "2025-05-26"
+  },
+  {
+    "channel": "[DEFEATED] SC - Declaration On The Declaration Of Declarations",
+    "messages": 7,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2026-03-09",
+    "latest": "2026-03-16"
+  },
+  {
+    "channel": "[PASSED] GA - Conserving Oceanic Reefs And Ledges",
+    "messages": 7,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2026-01-19",
+    "latest": "2026-03-28"
+  },
+  {
+    "channel": "[PASSED] GA - Repeal \"Ban Profits On Workers' Deaths\"",
+    "messages": 7,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2026-02-16",
+    "latest": "2026-04-18"
+  },
+  {
+    "channel": "[PASSED] GA - Repeal \"End Collective Punishment\"",
+    "messages": 7,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2026-02-20",
+    "latest": "2026-04-21"
+  },
+  {
+    "channel": "[PASSED] SC - Commend East Malaysia",
+    "messages": 7,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2026-01-03",
+    "latest": "2026-01-10"
+  },
+  {
+    "channel": "[Withdrawn] GA - Airspace Sovereignty Doctrine (Re-Submit)",
+    "messages": 7,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-10-08",
+    "latest": "2024-10-20"
+  },
+  {
+    "channel": "[Withdrawn] GA - Digital Addiction Protocol",
+    "messages": 7,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-08-12",
+    "latest": "2025-08-27"
+  },
+  {
+    "channel": "[Withdrawn] GA - International Food Labelling",
+    "messages": 7,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-03-01",
+    "latest": "2025-03-30"
+  },
+  {
+    "channel": "[Withdrawn] GA - Repeal \"Chemical Weapons Accord\" (Resubmit)",
+    "messages": 7,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-10-25",
+    "latest": "2024-11-02"
+  },
+  {
+    "channel": "SC - Commend UPC (Resolution at Vote)",
+    "messages": 7,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-02-04",
+    "latest": "2025-02-07"
+  },
+  {
+    "channel": "[Concluded] GA - Access To Basic Banking And Lending",
+    "messages": 6,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-05-18",
+    "latest": "2024-06-14"
+  },
+  {
+    "channel": "[Concluded] GA - Civilian Air Compact",
+    "messages": 6,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-09-24",
+    "latest": "2024-10-04"
+  },
+  {
+    "channel": "[Concluded] GA - Commercial Vehicle Operators Safety Standards",
+    "messages": 6,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-02-14",
+    "latest": "2025-03-22"
+  },
+  {
+    "channel": "[Concluded] GA - Convention On Marine Wildlife Strikes",
+    "messages": 6,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-07-21",
+    "latest": "2024-08-01"
+  },
+  {
+    "channel": "[Concluded] GA - Diesel Emissions Act",
+    "messages": 6,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-04-04",
+    "latest": "2025-04-16"
+  },
+  {
+    "channel": "[Concluded] GA - Free Artistic Usage Act",
+    "messages": 6,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-02-18",
+    "latest": "2025-03-22"
+  },
+  {
+    "channel": "[Concluded] GA - International Charter For Animal Welfare",
+    "messages": 6,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-09-08",
+    "latest": "2024-09-26"
+  },
+  {
+    "channel": "[Concluded] GA - International Criminal Apprehension Accord",
+    "messages": 6,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-09-20",
+    "latest": "2024-10-01"
+  },
+  {
+    "channel": "[Concluded] GA - Minimal Services During Public Protest Acts",
+    "messages": 6,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2026-03-09",
+    "latest": "2026-03-16"
+  },
+  {
+    "channel": "[Concluded] GA - Money Markets Funds Protocol",
+    "messages": 6,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-08-01",
+    "latest": "2024-08-19"
+  },
+  {
+    "channel": "[Concluded] GA - Oil Spill Recovery",
+    "messages": 6,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-05-03",
+    "latest": "2024-06-08"
+  },
+  {
+    "channel": "[Concluded] GA - Prohibition On Coerced Testimony",
+    "messages": 6,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-11-02",
+    "latest": "2024-11-24"
+  },
+  {
+    "channel": "[Concluded] GA - Repeal \"Airline Safety And Comfort Disclosures\"",
+    "messages": 6,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-01-24",
+    "latest": "2025-02-22"
+  },
+  {
+    "channel": "[Concluded] GA - Repeal \"Protection Of Biomedical Research\"",
+    "messages": 6,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-10-18",
+    "latest": "2024-10-28"
+  },
+  {
+    "channel": "[Concluded] GA - Repeal \"Sustainable Timber Standards\"",
+    "messages": 6,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-04-04",
+    "latest": "2025-05-05"
+  },
+  {
+    "channel": "[Concluded] GA - Repeal \"Whistleblowing Convention\"",
+    "messages": 6,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-02-10",
+    "latest": "2025-03-18"
+  },
+  {
+    "channel": "[Concluded] GA - Repeal: “On Tobacco and Electronic Cigarettes”",
+    "messages": 6,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-05-25",
+    "latest": "2024-06-19"
+  },
+  {
+    "channel": "[Concluded] GA - The Ethnic Equality Act",
+    "messages": 6,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-12-01",
+    "latest": "2024-12-19"
+  },
+  {
+    "channel": "[Concluded] GA - The Right For A Fair Trial",
+    "messages": 6,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-10-11",
+    "latest": "2025-11-12"
+  },
+  {
+    "channel": "[Concluded] SC - Commend Malashaan Colony",
+    "messages": 6,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-07-12",
+    "latest": "2025-07-19"
+  },
+  {
+    "channel": "[Concluded] SC - Commend Outer Sparta (Resolution at Vote)",
+    "messages": 6,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-05-13",
+    "latest": "2024-05-18"
+  },
+  {
+    "channel": "[Concluded] SC - Injunct Kelios",
+    "messages": 6,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-09-06",
+    "latest": "2024-09-15"
+  },
+  {
+    "channel": "[Concluded] SC - Repeal “Injunct The Wellspring” (Resolution at Vote)",
+    "messages": 6,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-09-15",
+    "latest": "2024-09-19"
+  },
+  {
+    "channel": "[Concluded] SC - Repeal “Liberate Eclipsis”",
+    "messages": 6,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-10-04",
+    "latest": "2024-10-11"
+  },
+  {
+    "channel": "[Concluded] SC - The Blessed, The Bold, The Banished",
+    "messages": 6,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-04-22",
+    "latest": "2025-04-29"
+  },
+  {
+    "channel": "[PASSED] GA - Repeal \"Don't Kill The Poor Act\"",
+    "messages": 6,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2026-01-26",
+    "latest": "2026-03-28"
+  },
+  {
+    "channel": "[PASSED] GA - Repeal \"Maritime Cargo General Average\"",
+    "messages": 6,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2026-01-26",
+    "latest": "2026-03-28"
+  },
+  {
+    "channel": "[PASSED] SC - Injunct Cordone",
+    "messages": 6,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2026-04-13",
+    "latest": "2026-04-21"
+  },
+  {
+    "channel": "[Redundant] GA - Repeal \"Medical Facilities Protection\"",
+    "messages": 6,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-08-24",
+    "latest": "2025-08-27"
+  },
+  {
+    "channel": "[Withdrawn] GA - Regulating Games Of Chance And Skill",
+    "messages": 6,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-09-12",
+    "latest": "2024-09-26"
+  },
+  {
+    "channel": "[Withdrawn] GA - Right To Exit A Member State (Re-Submit)",
+    "messages": 6,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-09-26",
+    "latest": "2024-10-03"
+  },
+  {
+    "channel": "[Withdrawn] SC - Liberate Orthodox Radical Occupational Republic",
+    "messages": 6,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-10-20",
+    "latest": "2024-10-24"
+  },
+  {
+    "channel": "[AFD25] SC - Commend Holy King Kolo",
+    "messages": 5,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-04-01",
+    "latest": "2025-04-04"
+  },
+  {
+    "channel": "[Concluded] GA - Animal Husbandry Feed Chain",
+    "messages": 5,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-07-03",
+    "latest": "2024-07-24"
+  },
+  {
+    "channel": "[Concluded] GA - Care Of Magical Creatures",
+    "messages": 5,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-03-26",
+    "latest": "2025-04-24"
+  },
+  {
+    "channel": "[Concluded] GA - Catalytic Converter Implementation (Resubmit)",
+    "messages": 5,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-07-26",
+    "latest": "2024-08-07"
+  },
+  {
+    "channel": "[Concluded] GA - Convention on Expropriation",
+    "messages": 5,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-12-26",
+    "latest": "2025-01-17"
+  },
+  {
+    "channel": "[Concluded] GA - Convention On Personhood",
+    "messages": 5,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-06-14",
+    "latest": "2024-07-13"
+  },
+  {
+    "channel": "[Concluded] GA - Fair Pretrial Procedure",
+    "messages": 5,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-11-09",
+    "latest": "2024-11-30"
+  },
+  {
+    "channel": "[Concluded] GA - Preventing Employment Discrimination",
+    "messages": 5,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-03-16",
+    "latest": "2025-04-11"
+  },
+  {
+    "channel": "[Concluded] GA - Preventing Marine Wildlife Collisions",
+    "messages": 5,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-05-28",
+    "latest": "2024-06-25"
+  },
+  {
+    "channel": "[Concluded] GA - Promoting Climate-Resilient Farming",
+    "messages": 5,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-07-28",
+    "latest": "2024-08-09"
+  },
+  {
+    "channel": "[Concluded] GA - Recognition Of The Security Council",
+    "messages": 5,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-05-26",
+    "latest": "2025-05-29"
+  },
+  {
+    "channel": "[Concluded] GA - Regarding Artificial Islands (Re-Submit)",
+    "messages": 5,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-10-30",
+    "latest": "2024-11-14"
+  },
+  {
+    "channel": "[Concluded] GA - Regulating Child Internet Access",
+    "messages": 5,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-12-09",
+    "latest": "2024-12-17"
+  },
+  {
+    "channel": "[Concluded] GA - Regulating Electronic Waste",
+    "messages": 5,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-01-20",
+    "latest": "2025-02-17"
+  },
+  {
+    "channel": "[Concluded] GA - Repeal \"Access To Life-Saving Drugs\"",
+    "messages": 5,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-05-26",
+    "latest": "2025-05-29"
+  },
+  {
+    "channel": "[Concluded] GA - Repeal \"Action on Period Poverty\" (Resubmit #2)",
+    "messages": 5,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-12-23",
+    "latest": "2025-01-12"
+  },
+  {
+    "channel": "[Concluded] GA - Repeal \"Civilian Air Compact\"",
+    "messages": 5,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-10-22",
+    "latest": "2024-11-09"
+  },
+  {
+    "channel": "[Concluded] GA - Repeal \"Concerning Financial Fraud\" (Re-Submit)",
+    "messages": 5,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-09-28",
+    "latest": "2024-10-08"
+  },
+  {
+    "channel": "[Concluded] GA - Repeal \"Improving Safety In Deep Learning Development\"",
+    "messages": 5,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-05-23",
+    "latest": "2025-05-26"
+  },
+  {
+    "channel": "[Concluded] GA - Repeal \"Oil Spill Recovery\"",
+    "messages": 5,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-12-09",
+    "latest": "2025-01-05"
+  },
+  {
+    "channel": "[Concluded] GA - Repeal \"Preventing Abuses In Conservatorship\"",
+    "messages": 5,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-08-21",
+    "latest": "2024-09-15"
+  },
+  {
+    "channel": "[Concluded] GA - Repeal \"Preventing Employment Discrimination\"",
+    "messages": 5,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-05-05",
+    "latest": "2025-05-13"
+  },
+  {
+    "channel": "[Concluded] GA - Repeal \"Uranium Mining Standards Act\"",
+    "messages": 5,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2026-03-16",
+    "latest": "2026-03-31"
+  },
+  {
+    "channel": "[Concluded] GA - Repeal \"World Assembly Central Library Compact\"",
+    "messages": 5,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-01-12",
+    "latest": "2025-02-10"
+  },
+  {
+    "channel": "[Concluded] GA - Repeal: \"International Transport Safety\" (Resubmit)",
+    "messages": 5,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-05-03",
+    "latest": "2024-06-08"
+  },
+  {
+    "channel": "[Concluded] GA - Repeal: \"Right Of Emigration\"",
+    "messages": 5,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-05-03",
+    "latest": "2024-05-25"
+  },
+  {
+    "channel": "[Concluded] GA - Repeal: \"Rights Of Sapient Species\"",
+    "messages": 5,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-05-23",
+    "latest": "2024-06-14"
+  },
+  {
+    "channel": "[Concluded] GA - Timber Production And Sale Oversight",
+    "messages": 5,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-06-24",
+    "latest": "2024-07-21"
+  },
+  {
+    "channel": "[Concluded] SC - Commend Haymarket Riot",
+    "messages": 5,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-02-22",
+    "latest": "2025-03-01"
+  },
+  {
+    "channel": "[Concluded] SC - Commend New Makasta (Resolution at Vote)",
+    "messages": 5,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-05-05",
+    "latest": "2025-05-09"
+  },
+  {
+    "channel": "[Concluded] SC - Commend Philosophers (Pending)",
+    "messages": 5,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-09-22",
+    "latest": "2024-09-24"
+  },
+  {
+    "channel": "[Concluded] SC - Commend Sil Dorsett",
+    "messages": 5,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-03-08",
+    "latest": "2025-03-18"
+  },
+  {
+    "channel": "[Concluded] SC - Injunct Arkana Coalition",
+    "messages": 5,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-06-25",
+    "latest": "2024-07-13"
+  },
+  {
+    "channel": "[Concluded] SC - Injunct Empires Forever United (Army of Revolutions)",
+    "messages": 5,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-11-24",
+    "latest": "2024-11-30"
+  },
+  {
+    "channel": "[Concluded] SC - Injunct Empires Forever United (UPC)",
+    "messages": 5,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-11-24",
+    "latest": "2024-12-09"
+  },
+  {
+    "channel": "[Concluded] SC - Injunct Roses Without Thorns",
+    "messages": 5,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-10-24",
+    "latest": "2024-10-27"
+  },
+  {
+    "channel": "[Concluded] SC - Injunct Vibonia",
+    "messages": 5,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-04-07",
+    "latest": "2025-04-16"
+  },
+  {
+    "channel": "[Concluded] SC - Liberate Arkana Coalition",
+    "messages": 5,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-06-25",
+    "latest": "2024-07-13"
+  },
+  {
+    "channel": "[Concluded] SC - Repeal \"Injunct Arkana Coalition\"",
+    "messages": 5,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-07-28",
+    "latest": "2024-08-07"
+  },
+  {
+    "channel": "[Concluded] SC - Repeal \"Recognition Of The General Assembly\"",
+    "messages": 5,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-02-07",
+    "latest": "2025-02-12"
+  },
+  {
+    "channel": "[Concluded] SC - The Great Costume Party (Resolution at Vote)",
+    "messages": 5,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-10-24",
+    "latest": "2024-10-28"
+  },
+  {
+    "channel": "[ILLEGAL] SC - Condemn Pancakeon",
+    "messages": 5,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2026-03-31",
+    "latest": "2026-04-02"
+  },
+  {
+    "channel": "[PASSED] SC - Repeal \"Injunct Cordone\"",
+    "messages": 5,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2026-04-21",
+    "latest": "2026-04-25"
+  },
+  {
+    "channel": "[Withdrawn] GA - Charter On Socio-Cultural Discrimination",
+    "messages": 5,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-07-03",
+    "latest": "2024-07-13"
+  },
+  {
+    "channel": "[Withdrawn] GA - Railway Standards Act",
+    "messages": 5,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-08-09",
+    "latest": "2024-08-10"
+  },
+  {
+    "channel": "[Withdrawn] GA - Reducing Noise Pollution",
+    "messages": 5,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-03-14",
+    "latest": "2025-04-07"
+  },
+  {
+    "channel": "[Withdrawn] GA - Regarding Artificial Islands",
+    "messages": 5,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-10-24",
+    "latest": "2024-10-25"
+  },
+  {
+    "channel": "[Withdrawn] GA - Removing Toxins From Infrastructure (Resubmit)",
+    "messages": 5,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-03-12",
+    "latest": "2025-03-30"
+  },
+  {
+    "channel": "[Withdrawn] GA - Repeal: \"Forced Blood Sport Eradication Act\"",
+    "messages": 5,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-05-28",
+    "latest": "2024-06-01"
+  },
+  {
+    "channel": "[Withdrawn] GA - Right To Exit A Member State",
+    "messages": 5,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-06-01",
+    "latest": "2024-06-25"
+  },
+  {
+    "channel": "[WITHDRAWN] SC - Liberate Fort Knox",
+    "messages": 5,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2026-04-16",
+    "latest": "2026-04-18"
+  },
+  {
+    "channel": "[Concluded] GA - Aircraft Terrorism Prohibition",
+    "messages": 4,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-06-08",
+    "latest": "2024-07-13"
+  },
+  {
+    "channel": "[Concluded] GA - Autonomous Vehicles Act (Pending)",
+    "messages": 4,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-10-30",
+    "latest": "2024-11-09"
+  },
+  {
+    "channel": "[Concluded] GA - Ban On Juvenile Life Sentences Without Parole",
+    "messages": 4,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-05-03",
+    "latest": "2024-05-13"
+  },
+  {
+    "channel": "[Concluded] GA - Ban On Klyprer Worship",
+    "messages": 4,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-05-26",
+    "latest": "2025-05-29"
+  },
+  {
+    "channel": "[Concluded] GA - Basic Self-Defense Rights",
+    "messages": 4,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-06-08",
+    "latest": "2024-07-13"
+  },
+  {
+    "channel": "[Concluded] GA - Costs In Criminal Cases Act",
+    "messages": 4,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-01-12",
+    "latest": "2025-02-01"
+  },
+  {
+    "channel": "[Concluded] GA - Employment For Ethnic Citizens (Pending)",
+    "messages": 4,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-07-21",
+    "latest": "2024-07-24"
+  },
+  {
+    "channel": "[Concluded] GA - Fair Work Visas Act",
+    "messages": 4,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-05-03",
+    "latest": "2024-05-18"
+  },
+  {
+    "channel": "[Concluded] GA - Free Artistic Usage Act (Resubmit)",
+    "messages": 4,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-03-26",
+    "latest": "2025-04-20"
+  },
+  {
+    "channel": "[Concluded] GA - Improving Safety In Deep Learning Development (Pending)",
+    "messages": 4,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-05-13",
+    "latest": "2024-05-18"
+  },
+  {
+    "channel": "[Concluded] GA - International Cybersecurity Convention",
+    "messages": 4,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-03-26",
+    "latest": "2025-04-16"
+  },
+  {
+    "channel": "[Concluded] GA - Medical Waste Management And Safety Act",
+    "messages": 4,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-11-24",
+    "latest": "2024-12-17"
+  },
+  {
+    "channel": "[Concluded] GA - National Animal Protections",
+    "messages": 4,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2026-03-09",
+    "latest": "2026-03-16"
+  },
+  {
+    "channel": "[Concluded] GA - Normalized Templates For Passports (Resubmit)",
+    "messages": 4,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-06-22",
+    "latest": "2025-07-18"
+  },
+  {
+    "channel": "[Concluded] GA - On Smoking",
+    "messages": 4,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-12-09",
+    "latest": "2024-12-12"
+  },
+  {
+    "channel": "[Concluded] GA - Preventing Abuses In Conservatorship",
+    "messages": 4,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-06-19",
+    "latest": "2024-07-21"
+  },
+  {
+    "channel": "[Concluded] GA - Proscription On WA Military Force",
+    "messages": 4,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-05-26",
+    "latest": "2025-05-29"
+  },
+  {
+    "channel": "[Concluded] GA - Protection Of Exporting Goods",
+    "messages": 4,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-09-07",
+    "latest": "2024-09-12"
+  },
+  {
+    "channel": "[Concluded] GA - Psychiatric Care Act",
+    "messages": 4,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-08-27",
+    "latest": "2024-09-18"
+  },
+  {
+    "channel": "[Concluded] GA - Recognition Of Personal Ownership",
+    "messages": 4,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-04-16",
+    "latest": "2025-04-20"
+  },
+  {
+    "channel": "[Concluded] GA - Reducing In-Stream Barriers",
+    "messages": 4,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-05-09",
+    "latest": "2025-05-18"
+  },
+  {
+    "channel": "[Concluded] GA - Regulating International Transport",
+    "messages": 4,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-11-09",
+    "latest": "2024-11-27"
+  },
+  {
+    "channel": "[Concluded] GA - Repeal \"A Decriminalization Of Suicide\"",
+    "messages": 4,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-05-26",
+    "latest": "2025-05-29"
+  },
+  {
+    "channel": "[Concluded] GA - Repeal \"Aircraft Terrorism Prohibition\"",
+    "messages": 4,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-02-25",
+    "latest": "2025-03-30"
+  },
+  {
+    "channel": "[Concluded] GA - Repeal \"Bail Conditions Arrangements\"",
+    "messages": 4,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-10-14",
+    "latest": "2024-10-24"
+  },
+  {
+    "channel": "[Concluded] GA - Repeal \"Convention Against Heinous Crimes\"",
+    "messages": 4,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-07-03",
+    "latest": "2024-07-13"
+  },
+  {
+    "channel": "[Concluded] GA - Repeal \"For The Wrongly Convicted\"",
+    "messages": 4,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-12-09",
+    "latest": "2024-12-11"
+  },
+  {
+    "channel": "[Concluded] GA - Repeal \"In-Ovo Sexing of Chicks\"",
+    "messages": 4,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-04-22",
+    "latest": "2025-05-09"
+  },
+  {
+    "channel": "[Concluded] GA - Repeal \"Legal Equality Act\"",
+    "messages": 4,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-05-26",
+    "latest": "2025-05-29"
+  },
+  {
+    "channel": "[Concluded] GA - Repeal \"Military Death Penalty Ban\"",
+    "messages": 4,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-05-26",
+    "latest": "2025-05-29"
+  },
+  {
+    "channel": "[Concluded] GA - Repeal \"Money Market Funds Protocol\"",
+    "messages": 4,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-11-14",
+    "latest": "2024-12-04"
+  },
+  {
+    "channel": "[Concluded] GA - Repeal \"Nuclear Waste Safety Act\"",
+    "messages": 4,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-10-20",
+    "latest": "2024-11-02"
+  },
+  {
+    "channel": "[Concluded] GA - Repeal \"Prevention Of Torture\"",
+    "messages": 4,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-04-16",
+    "latest": "2025-05-05"
+  },
+  {
+    "channel": "[Concluded] GA - Repeal \"Reducing Light Pollution\"",
+    "messages": 4,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-01-17",
+    "latest": "2025-02-14"
+  },
+  {
+    "channel": "[Concluded] GA - Repeal \"Regulating Electronic Waste\"",
+    "messages": 4,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-02-25",
+    "latest": "2025-04-04"
+  },
+  {
+    "channel": "[Concluded] GA - Repeal \"Sensible Limits On Hunting\"",
+    "messages": 4,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-06-01",
+    "latest": "2024-06-27"
+  },
+  {
+    "channel": "[Concluded] GA - Repeal \"Standardized Passport Arrangements\"",
+    "messages": 4,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-11-18",
+    "latest": "2024-12-09"
+  },
+  {
+    "channel": "[Concluded] GA - Repeal \"Sustainable Forest Management\"",
+    "messages": 4,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-11-24",
+    "latest": "2024-12-11"
+  },
+  {
+    "channel": "[Concluded] GA - Repeal \"The Prisoners Of War Accord\"",
+    "messages": 4,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-05-26",
+    "latest": "2025-05-29"
+  },
+  {
+    "channel": "[Concluded] GA - Repeal \"To Prevent Dangerous Debris\"",
+    "messages": 4,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-01-28",
+    "latest": "2025-03-10"
+  },
+  {
+    "channel": "[Concluded] SC - Appreciation For Bigfoot And The Unknown (Resolution at Vote)",
+    "messages": 4,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-10-16",
+    "latest": "2024-10-24"
+  },
+  {
+    "channel": "[Concluded] SC - Commend Daarwyrth (Resolution at Vote)",
+    "messages": 4,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-02-20",
+    "latest": "2025-02-25"
+  },
+  {
+    "channel": "[Concluded] SC - Commend Kranostav (Resolution at Vote)",
+    "messages": 4,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-04-16",
+    "latest": "2025-04-20"
+  },
+  {
+    "channel": "[Concluded] SC - Condemn Lancaster Of Wessex",
+    "messages": 4,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-03-09",
+    "latest": "2025-03-14"
+  },
+  {
+    "channel": "[Concluded] SC - Condemn Radioactive Medals",
+    "messages": 4,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-04-07",
+    "latest": "2025-04-11"
+  },
+  {
+    "channel": "[Concluded] SC - Liberate Empires Forever United (UPC)",
+    "messages": 4,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-11-24",
+    "latest": "2024-11-30"
+  },
+  {
+    "channel": "[Concluded] SC - Repeal \"Injunct England\" (Resolution at Vote)",
+    "messages": 4,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-04-29",
+    "latest": "2025-05-18"
+  },
+  {
+    "channel": "[NEXT] GA - Protecting Wartime Internees",
+    "messages": 4,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2026-03-09",
+    "latest": "2026-04-25"
+  },
+  {
+    "channel": "[Withdrawn] GA - Airspace Sovereignty Doctrine",
+    "messages": 4,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-06-24",
+    "latest": "2024-07-13"
+  },
+  {
+    "channel": "[Withdrawn] GA - International Charter For Animal Welfare",
+    "messages": 4,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-08-16",
+    "latest": "2024-08-19"
+  },
+  {
+    "channel": "[WITHDRAWN] GA - Regulations On International Arms Transfers",
+    "messages": 4,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2026-03-09",
+    "latest": "2026-04-09"
+  },
+  {
+    "channel": "[Withdrawn] GA - Removing Toxins From Infrastructure",
+    "messages": 4,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-01-12",
+    "latest": "2025-01-28"
+  },
+  {
+    "channel": "[Withdrawn] GA - Repeal \"Reducing Bycatch\" (Resubmit)",
+    "messages": 4,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-11-09",
+    "latest": "2024-11-19"
+  },
+  {
+    "channel": "[Withdrawn] GA - The Civil Equality Act",
+    "messages": 4,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-11-18",
+    "latest": "2024-11-30"
+  },
+  {
+    "channel": "[Withdrawn] GA - Vaccine Research Act",
+    "messages": 4,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-01-03",
+    "latest": "2025-01-17"
+  },
+  {
+    "channel": "GA - Repeal \"A Decriminalization Of Suicide\"",
+    "messages": 4,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2026-03-16",
+    "latest": "2026-03-16"
+  },
+  {
+    "channel": "IFV - Impending FOR GA - Against Racial Discrimination",
+    "messages": 4,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-01-20",
+    "latest": "2024-01-23"
+  },
+  {
+    "channel": "SC - Commend Pland Adanna",
+    "messages": 4,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-07-06",
+    "latest": "2025-07-12"
+  },
+  {
+    "channel": "SC - Commend ROM",
+    "messages": 4,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-04-11",
+    "latest": "2025-04-16"
+  },
+  {
+    "channel": "[AFD25] GA - More Freedom To Governance",
+    "messages": 3,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-04-01",
+    "latest": "2025-04-04"
+  },
+  {
+    "channel": "[AFD25] GA - Repeal \"Regulating Electronic Waste\" (NAMISTAN)",
+    "messages": 3,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-04-01",
+    "latest": "2025-04-04"
+  },
+  {
+    "channel": "[AFD25] GA - Stop Littering",
+    "messages": 3,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-04-01",
+    "latest": "2025-04-04"
+  },
+  {
+    "channel": "SC - Commend Kractero (Millenhaal)",
+    "messages": 3,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2025-03-16",
+    "latest": "2025-03-18"
+  },
+  {
+    "channel": "GA - On Basic Education",
+    "messages": 2,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2026-03-09",
+    "latest": "2026-03-09"
+  },
+  {
+    "channel": "GA - Property Rights in Extraterrestrial Space",
+    "messages": 2,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2026-04-09",
+    "latest": "2026-04-09"
+  },
+  {
+    "channel": "Impending FOR SC - Injunct UEPU",
+    "messages": 2,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-01-21",
+    "latest": "2024-01-22"
+  },
+  {
+    "channel": "The Queue Ahead",
+    "messages": 1,
+    "branches": [
+      "executive"
+    ],
+    "earliest": "2024-06-01",
+    "latest": "2024-06-01"
+  }
+]
