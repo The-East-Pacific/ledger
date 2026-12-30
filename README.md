@@ -36,6 +36,18 @@ No coding needed.
 5. **Done.** It exports the channel (including threads and forum posts), updates the
    index, and marks the row `Frozen=yes`. It appears on the website within a minute.
 
+## List channels from your servers
+
+To get a list of channels instead of finding each channel ID by hand:
+
+1. Make sure the Ledger bot is in the server and can view the channels.
+2. Go to **Actions → List Discord Channels → Run workflow → Run**.
+3. Download the **discord-channel-lists** artifact. It contains one CSV per server plus `all-servers.csv`.
+4. `Server`, `ChannelID`, and `Label` are prefilled. Fill in `Branch` and `Subbranch`, and use the extra `Category` and `Type` columns to help sort.
+5. Copy the first six columns (`Server` through `Frozen`) into `channels.csv`.
+
+Only text, announcement, forum, and media channels are listed. Categories, voice channels, and stage channels are omitted.
+
 ## About `Frozen`
 These channels are perma-archived (no new posts), so after a clean export the row is
 marked `Frozen=yes` and future runs skip it. To **re-export** a channel (e.g. the

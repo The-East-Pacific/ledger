@@ -1,0 +1,29 @@
+name: List Discord Channels
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  list:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Export channel lists
+        env:
+          BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
+        run: node scripts/list-channels.mjs
+
+      - name: Upload channel lists
+        uses: actions/upload-artifact@v4
+        with:
+          name: discord-channel-lists
+          path: channel-lists/
+          if-no-files-found: error
