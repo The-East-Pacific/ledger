@@ -23,6 +23,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { execFileSync } from "node:child_process";
 import { writeChannelsIndex } from "./channels-index.mjs";
+import { writeActivityIndex } from "./activity-index.mjs";
 
 const SOURCE = process.env.SOURCE;
 const TERM = process.env.TERM || "archive";
@@ -232,6 +233,7 @@ for (const [branch, r] of branchRows) {
 }
 fs.writeFileSync("all-search-index.json", JSON.stringify(allRows), "utf8");
 writeChannelsIndex(allRows);
+writeActivityIndex(allRows);
 fs.writeFileSync(STATE_FILE, JSON.stringify(state), "utf8");
 console.log(`index: ${allRows.length} messages; for D1: ${changed.length}; metadata resync: ${metaChangedChannels} channel(s); media mirrored ${mirrored}, failed ${mirrorFailed}`);
 
