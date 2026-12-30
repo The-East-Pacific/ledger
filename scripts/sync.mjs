@@ -122,18 +122,20 @@ if (exportedIds.size) {
 
 // 2) Mirror user-upload attachments to R2 (skip if already stored)
 const safeName = (s) => String(s || "file").replace(/[^A-Za-z0-9._-]+/g, "_").slice(0, 120);
-const mediaUrl = (key) => MEDIA_API + "/media/" + key.split("/").map(encodeURIComponent).join("/");
+const mediaKeyPath = (key) => key.split("/").map(encodeURIComponent).join("/");
+const mediaUrl = (key) => MEDIA_API + "/media/" + mediaKeyPath(key);
+const mediaCheckUrl = (key) => API + "/media/" + mediaKeyPath(key);
 
 async function mirror(cdnUrl, key) {
   try {
-    const head = await fetch(mediaUrl(key), { method: "HEAD" });
+    const head = await fetch(mediaCheckUrl(key), { method: "HEAD" });
     if (head.ok) return mediaUrl(key);
   } catch { /* fall through and upload */ }
   const res = await fetch(cdnUrl);
   if (!res.ok) throw new Error("cdn " + res.status);
   const buf = await res.arrayBuffer();
   const type = res.headers.get("content-type") || "application/octet-stream";
-  const up = await fetch(`${MEDIA_API}/admin/media`, {
+  const up = await fetch(`${API}/admin/media`, {
     method: "POST",
     headers: { "x-admin-key": ADMIN_KEY, "x-media-key": key, "x-media-type": type },
     body: buf,
