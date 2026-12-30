@@ -5,6 +5,8 @@ index that powers the public website and the `/search-public` command.
 
 Website: **https://ledger.theeastpacific.com/**
 
+The website frontend lives in [The-East-Pacific/theeastpacific.com](https://github.com/The-East-Pacific/theeastpacific.com) under `apps/ledger`. This repo holds the archive exports, channel map and workflows.
+
 This repo is meant to be **self-serve** — you edit one file and run one workflow.
 No coding needed.
 
