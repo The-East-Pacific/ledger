@@ -15,6 +15,11 @@ on:
         description: 'Only this server (blank = all)'
         required: false
         type: string
+      force_resync:
+        description: 'Resend all rows to the search backend'
+        required: false
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -42,6 +47,8 @@ jobs:
           BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
           SEARCH_API: ${{ secrets.SEARCH_API }}
           SEARCH_ADMIN_KEY: ${{ secrets.SEARCH_ADMIN_KEY }}
+          MEDIA_API: https://media.tep.one
+          FORCE_RESYNC: ${{ inputs.force_resync }}
         run: node scripts/sync.mjs
 
       - name: Commit and push

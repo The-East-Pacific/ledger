@@ -14,6 +14,8 @@
 //   BRANCH / SERVER   optional filters (only export rows matching)
 //   SEARCH_API        backend base URL (required for media + sync)
 //   SEARCH_ADMIN_KEY  backend admin key
+//   MEDIA_API         media base URL (default "https://media.tep.one")
+//   FORCE_RESYNC      "true" to resend every row to the backend
 //
 // Map file (channels.csv): Server,Branch,Subbranch,ChannelID,Label,Frozen
 // Blank Subbranch = "main"; Frozen=yes skips re-export. Provider/embed images
@@ -30,6 +32,8 @@ const TERM = process.env.TERM || "archive";
 const TOKEN = process.env.BOT_TOKEN;
 const DCE = process.env.DCE || "DiscordChatExporter.Cli";
 const API = (process.env.SEARCH_API || "").replace(/\/+$/, "");
+const MEDIA_API = (process.env.MEDIA_API || "https://media.tep.one").replace(/\/+$/, "");
+const FORCE_RESYNC = /^(1|true|yes)$/i.test(process.env.FORCE_RESYNC || "");
 const ADMIN_KEY = process.env.SEARCH_ADMIN_KEY;
 const ROOT = "archives";
 const MAP_FILE = "channels.csv";
@@ -118,7 +122,7 @@ if (exportedIds.size) {
 
 // 2) Mirror user-upload attachments to R2 (skip if already stored)
 const safeName = (s) => String(s || "file").replace(/[^A-Za-z0-9._-]+/g, "_").slice(0, 120);
-const mediaUrl = (key) => API + "/media/" + key.split("/").map(encodeURIComponent).join("/");
+const mediaUrl = (key) => MEDIA_API + "/media/" + key.split("/").map(encodeURIComponent).join("/");
 
 async function mirror(cdnUrl, key) {
   try {
@@ -129,13 +133,14 @@ async function mirror(cdnUrl, key) {
   if (!res.ok) throw new Error("cdn " + res.status);
   const buf = await res.arrayBuffer();
   const type = res.headers.get("content-type") || "application/octet-stream";
-  const up = await fetch(`${API}/admin/media`, {
+  const up = await fetch(`${MEDIA_API}/admin/media`, {
     method: "POST",
     headers: { "x-admin-key": ADMIN_KEY, "x-media-key": key, "x-media-type": type },
     body: buf,
   });
   if (!up.ok) throw new Error("upload " + up.status);
-  return (await up.json()).url;
+  await up.json().catch(() => null);
+  return mediaUrl(key);
 }
 
 // 3) Build indexes; collect only new messages for D1
@@ -166,7 +171,7 @@ for (const file of walk(ROOT)) {
   const info = map[channelId] || { branch, sub: "main" };
   const prevState = readChannelState(channelId);
   const lastId = prevState.lastId;
-  const metaChanged = prevState.branch !== info.branch || prevState.sub !== info.sub;
+  const metaChanged = FORCE_RESYNC || prevState.branch !== info.branch || prevState.sub !== info.sub;
   let maxId = lastId;
   if (metaChanged) metaChangedChannels++;
 
