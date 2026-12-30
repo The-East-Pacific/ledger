@@ -10,9 +10,13 @@ No coding needed.
 
 ## Archive a channel (step by step)
 
-1. **Get the channel ID.** In Discord: Settings → Advanced → enable **Developer Mode**,
+1. **Add the Ledger bot to the Discord server.** The bot must be a member of the
+   server and have **View Channel** and **Read Message History** on every channel
+   you want to archive, including threads and forum posts. The workflow exports with
+   the bot token, so channels it cannot see fail with a 403.
+2. **Get the channel ID.** In Discord: Settings → Advanced → enable **Developer Mode**,
    then right-click the channel → **Copy Channel ID**.
-2. **Add a row to `channels.csv`.** On GitHub: open `channels.csv` → pencil (edit) →
+3. **Add a row to `channels.csv`.** On GitHub: open `channels.csv` → pencil (edit) →
    add a line → **Commit changes**.
    ```
    Server,Branch,Subbranch,ChannelID,Label,Frozen
@@ -26,10 +30,10 @@ No coding needed.
    | `ChannelID` | The ID you copied. |
    | `Label` | A short name for you. |
    | `Frozen` | Leave **blank** — the workflow sets it to `yes` after a successful export. |
-3. **Run the workflow.** **Actions → Archive Ledger → Run workflow → Run.**
+4. **Run the workflow.** **Actions → Archive Ledger → Run workflow → Run.**
    - **`term`** = the source server/group this batch came from (e.g. `main`). **Required.**
    - Optionally set `branch` or `server` to process only a slice.
-4. **Done.** It exports the channel (including threads and forum posts), updates the
+5. **Done.** It exports the channel (including threads and forum posts), updates the
    index, and marks the row `Frozen=yes`. It appears on the website within a minute.
 
 ## About `Frozen`
